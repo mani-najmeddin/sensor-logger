@@ -1,0 +1,17 @@
+{
+  "samples": 7200,
+  "valid_samples": 7109,
+  "valid_percent": 98.74,
+  "mean_c": 63.45,
+  "std_c": 12.12,
+  "min_c": 39.4,
+  "max_c": 85.5,
+  "seconds_above_alarm_level": 756.0,
+  "alarm_count": 1,
+  "quality": {
+    "missing_filled": 58,
+    "ok": 7040,
+    "outlier_filled": 11,
+    "stuck": 91
+  }
+}

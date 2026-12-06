@@ -1,0 +1,11 @@
+{
+  "injected_spikes": 11,
+  "spikes_found": 11,
+  "spikes_missed": 0,
+  "false_outlier_flags": 0,
+  "stuck_samples_injected": 90,
+  "stuck_samples_found": 90,
+  "stuck_false_flags": 1,
+  "injected_missing_samples": 58,
+  "mean_abs_error_vs_true_c": 0.317
+}
